@@ -11,4 +11,4 @@ def apply_coupon(amount, code):
     if code not in COUPONS:
         raise ValueError(f"Unknown coupon: {code}")
     percent = COUPONS[code]
-    return amount - percent
+    return amount * (1 - percent / 100)
